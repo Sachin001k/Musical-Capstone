@@ -1,0 +1,15 @@
+analysis_options.yaml
+android
+build
+docs
+env.example.json
+ios
+l10n.yaml
+lib
+musical_capstone.iml
+out.txt
+pubspec.lock
+pubspec.yaml
+README.md
+supabase
+test

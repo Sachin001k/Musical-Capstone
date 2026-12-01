@@ -1,0 +1,19 @@
+{
+  // F5 / Run ▶ in VS Code. "with Supabase" reads keys from env.json (git-ignored).
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Thaai Isai (demo, no backend)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "Thaai Isai (with Supabase)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define-from-file=env.json"]
+    }
+  ]
+}
